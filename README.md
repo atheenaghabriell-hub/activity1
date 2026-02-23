@@ -1,2 +1,6 @@
 # activity1
-excited for real finally!!
+
+This is my first changes 
+
+Atheena Ghabriell M. Golosino
+ BSINFOTECH 202-C (2026)
